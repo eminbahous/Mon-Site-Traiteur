@@ -1,0 +1,19 @@
+@import "tailwindcss";
+.app-container {
+  @apply max-w-7xl mx-auto px-6 lg:px-10;
+}
+.container-site {
+  max-width: 1350px;   /* Largeur max de la page */
+  margin-left: auto;    /* Centrage horizontal */
+  margin-right: auto;
+  padding-left: 1.5rem; /* 24px */
+  padding-right: 1.5rem;
+}
+
+/* Pour les écrans plus grands */
+@media (min-width: 1024px) {
+  .container-site {
+    padding-left: 2.5rem; /* 40px */
+    padding-right: 2.5rem;
+  }
+}
